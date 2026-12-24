@@ -182,6 +182,18 @@ that drafts your profile from your resume in any AI assistant.
 
 ## Configuring the title filter
 
+Try the filter before connecting Gmail or paying for AI scoring:
+
+```bash
+python src/preview_titles.py
+python src/preview_titles.py --config config/config.yaml
+```
+
+The first command uses the example keywords. Both read the free daily sample
+of 500 US postings from The [Jobs API](https://thejobsapi.com/) without a key.
+They run the same deduplication and title rules locally and show how many
+jobs each keyword skips. No profile, keywords or email are sent.
+
 The title pre-filter decides which jobs are worth scoring, by **title alone**,
 before any AI cost. Two lists in `config.yaml`:
 
